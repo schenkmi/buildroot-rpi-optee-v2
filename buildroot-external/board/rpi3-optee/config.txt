@@ -1,0 +1,11 @@
+# VideoCore config for TF-A -> OP-TEE -> U-Boot on RPi3.
+# armstub8.bin holds BL1+FIP (BL2/BL31/OP-TEE/U-Boot); the firmware's "kernel"
+# is never run, but start.elf still wants a file name here.
+arm_64bit=1
+armstub=armstub8.bin
+kernel=Image
+enable_uart=1
+core_freq=250
+disable_commandline_tags=1
+# Keep PL011 on the GPIO header, push Bluetooth to mini-UART
+dtoverlay=miniuart-bt

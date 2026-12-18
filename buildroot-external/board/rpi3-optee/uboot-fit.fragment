@@ -1,0 +1,14 @@
+CONFIG_ARM64=y
+# Control DTB must come from U-Boot itself (holds the pubkey), not from the VideoCore firmware
+# CONFIG_OF_BOARD is not set
+# CONFIG_OF_HAS_PRIOR_STAGE is not set
+CONFIG_OF_CONTROL=y
+CONFIG_OF_SEPARATE=y
+CONFIG_DEFAULT_DEVICE_TREE="broadcom/bcm2837-rpi-3-b-plus"
+CONFIG_FIT=y
+CONFIG_FIT_SIGNATURE=y
+CONFIG_FIT_VERBOSE=y
+CONFIG_RSA=y
+CONFIG_LEGACY_IMAGE_FORMAT=n
+CONFIG_BOOTCOMMAND="fatload mmc 0:1 ${loadaddr} kernel.fit; bootm ${loadaddr}"
+CONFIG_BOOTARGS="console=ttyAMA0,115200 root=/dev/mmcblk0p2 rootwait"
