@@ -3,7 +3,7 @@
 set -e
 
 BOARD_DIR="$(dirname "$0")"
-GENIMAGE_CFG="${BOARD_DIR}/genimage.cfg"
+GENIMAGE_CFG="${BOARD_DIR}/genimage-fit.cfg"
 GENIMAGE_TMP="${BUILD_DIR}/genimage.tmp"
 MKIMAGE="${HOST_DIR}/bin/mkimage"
 DTC="${HOST_DIR}/bin/dtc"
